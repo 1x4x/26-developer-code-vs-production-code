@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="244" viewBox="0 0 1000 244" role="img">
+  <title>From a local prototype to a live service</title>
+  <rect width="1000" height="244" rx="20" fill="#10192c"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f3f6ff">
+    <defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1" fill="#334565"/></pattern></defs>
+    <rect x="14" y="12" width="972" height="220" fill="url(#grid)"/>
+    <g stroke="#ffbb74" fill="#19243b" stroke-width="3">
+      <rect x="61" y="58" width="148" height="105" rx="10"/>
+      <path d="M47 172H223L211 185H59Z"/>
+      <path d="M119 91L98 110L119 129M151 91L172 110L151 129M142 84L128 136" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+    </g>
+    
+    <text x="250" y="108" fill="#ffbb74" font-size="34" font-weight="600">Developer</text>
+    <text x="250" y="148" fill="#f3f6ff" font-size="34" font-weight="600">code</text>
+    <path d="M458 122H540M526 108L540 122L526 136" stroke="#90a5c7" stroke-width="4" fill="none" stroke-linecap="round"/>
+    
+    <text x="583" y="108" fill="#60e6c1" font-size="34" font-weight="600">Production</text>
+    <text x="583" y="148" fill="#f3f6ff" font-size="34" font-weight="600">code</text>
+    <g transform="translate(800 59)"><rect width="138" height="36" rx="8" fill="#16383e" stroke="#60e6c1" stroke-width="2.5"/><circle cx="18" cy="18" r="5" fill="#60e6c1"/><path d="M87 18H119" stroke="#60e6c1" stroke-width="4" stroke-linecap="round"/></g>
+    <g transform="translate(800 104)"><rect width="138" height="36" rx="8" fill="#16383e" stroke="#60e6c1" stroke-width="2.5"/><circle cx="18" cy="18" r="5" fill="#60e6c1"/><path d="M87 18H119" stroke="#60e6c1" stroke-width="4" stroke-linecap="round"/></g>
+    <g transform="translate(800 149)"><rect width="138" height="36" rx="8" fill="#16383e" stroke="#60e6c1" stroke-width="2.5"/><circle cx="18" cy="18" r="5" fill="#60e6c1"/><path d="M87 18H119" stroke="#60e6c1" stroke-width="4" stroke-linecap="round"/></g>
+  </g>
+</svg>
