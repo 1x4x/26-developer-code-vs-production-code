@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="262" viewBox="0 0 1000 262" role="img">
+  <title>User lookup outcomes for invalid, missing and existing IDs</title>
+  <rect width="1000" height="262" rx="20" fill="#10192c"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f3f6ff">
+    <path d="M233 131H278V55H328M278 131H328M278 131V207H328" stroke="#8195b5" stroke-width="3" fill="none"/>
+    <rect x="28" y="99" width="205" height="64" rx="12" fill="#243553"/>
+    
+    <text x="47" y="139" fill="#fff" font-size="23" font-weight="600">GET /users/{id}</text>
+    <g transform="translate(0 55)">
+      <rect x="328" y="-28" width="644" height="56" rx="10" fill="#1b2942"/>
+      <rect x="328" y="-22" width="5" height="44" rx="2" fill="#ffbb74"/>
+      
+    <text x="357" y="8" fill="#edf3ff" font-size="23" font-weight="600">ID is zero or negative</text>
+    <text x="662" y="8" fill="#ffbb74" font-size="24" font-weight="600">400</text>
+    <text x="739" y="8" fill="#ffbb74" font-size="23" font-weight="600">Bad Request</text>
+    </g>
+    <g transform="translate(0 131)">
+      <rect x="328" y="-28" width="644" height="56" rx="10" fill="#1b2942"/>
+      <rect x="328" y="-22" width="5" height="44" rx="2" fill="#bbaaff"/>
+      
+    <text x="357" y="8" fill="#edf3ff" font-size="23" font-weight="600">No matching user</text>
+    <text x="662" y="8" fill="#bbaaff" font-size="24" font-weight="600">404</text>
+    <text x="739" y="8" fill="#bbaaff" font-size="23" font-weight="600">Not Found</text>
+    </g>
+    <g transform="translate(0 207)">
+      <rect x="328" y="-28" width="644" height="56" rx="10" fill="#1b2942"/>
+      <rect x="328" y="-22" width="5" height="44" rx="2" fill="#60e6c1"/>
+      
+    <text x="357" y="8" fill="#edf3ff" font-size="23" font-weight="600">User found</text>
+    <text x="662" y="8" fill="#60e6c1" font-size="24" font-weight="600">200</text>
+    <text x="739" y="8" fill="#60e6c1" font-size="23" font-weight="600">OK</text>
+    </g>
+  </g>
+</svg>
